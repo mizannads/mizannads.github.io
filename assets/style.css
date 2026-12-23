@@ -37,7 +37,7 @@ header.site{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.82);ba
 .portrait-frame img{display:block;width:100%;height:auto;filter:drop-shadow(0 18px 26px rgba(3,10,30,.45))}
 .chip{position:absolute;z-index:2;display:flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);color:var(--navy);font-weight:800;font-size:.92rem;padding:.55rem .95rem;border-radius:999px;box-shadow:0 16px 36px rgba(3,10,30,.35);border:1px solid rgba(255,255,255,.7);white-space:nowrap;animation:floaty 5.5s ease-in-out infinite}
 .chip .dot{width:.55rem;height:.55rem;border-radius:50%;background:var(--orange);flex:none}
-.chip-a{top:9%;left:-3.2rem}.chip-b{bottom:21%;right:-2.6rem;animation-delay:1.4s}.chip-c{bottom:-1rem;left:6%;animation-delay:2.6s}
+.chip-a{top:9%;left:-3.2rem}.chip-b{bottom:36%;right:-2.6rem;animation-delay:1.4s}.chip-c{bottom:-1rem;left:6%;animation-delay:2.6s}
 @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
 /* Proof band — glass */
 .proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:1.7rem}
@@ -105,3 +105,17 @@ table{width:100%;border-collapse:separate;border-spacing:0;background:#fff;borde
  .cta-band{padding:2.2rem 1.4rem}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+
+/* Case-study proof screenshots + lightbox */
+.proof-shot{margin:1.1rem 0 0}
+.shot-btn{display:block;width:100%;padding:0;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;cursor:zoom-in;box-shadow:0 8px 24px rgba(16,34,74,.08);transition:transform .18s,box-shadow .18s}
+.shot-btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(16,34,74,.16)}
+.shot-btn img{display:block;width:100%;height:auto}
+.proof-shot figcaption{font-size:.86rem;color:var(--muted);margin-top:.5rem;font-weight:600}
+.lightbox{position:fixed;inset:0;z-index:200;background:rgba(7,14,32,.92);display:none;align-items:center;justify-content:center;padding:1.2rem}
+.lightbox.open{display:flex}
+.lightbox figure{margin:0;max-width:min(1100px,96vw);text-align:center}
+.lightbox img{max-width:100%;max-height:84vh;width:auto;height:auto;border-radius:14px;background:#fff;box-shadow:0 30px 80px rgba(0,0,0,.5)}
+.lightbox figcaption{color:#dbe6ff;margin-top:.8rem;font-weight:600;font-size:.95rem}
+.lightbox-close{position:absolute;top:1rem;right:1rem;width:2.8rem;height:2.8rem;border-radius:50%;border:2px solid rgba(255,255,255,.6);background:rgba(255,255,255,.1);color:#fff;font-size:1.3rem;cursor:pointer;line-height:1}
+.lightbox-close:hover{background:rgba(255,255,255,.25)}
