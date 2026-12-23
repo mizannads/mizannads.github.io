@@ -175,3 +175,6 @@ header.site .menu-btn{color:#fff}
 .chip{font-size:.82rem;padding:.5rem .8rem}
 .chip-a{top:2%;left:-4.6rem}.chip-d{top:34%;left:-5.2rem}.chip-b{bottom:26%;right:-4.4rem}.chip-c{bottom:-1rem;left:2%}
 @media(max-width:1020px){.chip-a{left:-1.2rem}.chip-d{left:-1.4rem}.chip-b{right:-1.2rem}}
+
+/* Prominent niche badge */
+.card .tag{display:inline-block;background:linear-gradient(135deg,#06351f,#0d7a47);color:#fff;font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:.42rem .85rem;border-radius:999px;margin-bottom:.7rem}
