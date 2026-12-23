@@ -137,3 +137,17 @@ h1,h2,h3{letter-spacing:-.03em}
 .btn{border-radius:999px;padding:.95rem 1.7rem;box-shadow:0 10px 26px rgba(27,79,216,.28)}
 .filter-bar{position:sticky;top:76px;z-index:60;background:rgba(247,249,255,.92);backdrop-filter:blur(10px);border:1px solid #dfe8fa;border-radius:999px;padding:.45rem;box-shadow:0 12px 32px rgba(16,34,74,.10)}
 @media(max-width:640px){.filter-bar{top:64px;border-radius:18px}}
+
+/* Premium green header + animations */
+header.site{background:linear-gradient(90deg,#06351f,#0a5c36 55%,#0d7a47)!important;box-shadow:0 10px 30px rgba(6,53,31,.28)}
+header.site .logo,header.site nav a{color:#fff!important}
+header.site nav a:hover{color:#b7f4d2!important}
+header.site .menu-btn{color:#fff}
+.reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal.in{opacity:1;transform:none}
+.card{transition:transform .35s ease,box-shadow .35s ease}
+.card:hover{transform:translateY(-6px)}
+.btn{transition:transform .25s ease,box-shadow .25s ease}
+.btn:hover{transform:translateY(-2px)}
+.filter-btn.active{background:linear-gradient(135deg,#06351f,#0d7a47)}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}

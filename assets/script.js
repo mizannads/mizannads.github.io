@@ -39,3 +39,11 @@
   var hash=location.hash.replace('#','');
   if(['meta-ecom','meta-service','google-ecom','google-service'].indexOf(hash)>-1)apply(hash);
 })();
+
+(function(){
+  var els=document.querySelectorAll('.card,.section-head,.proof-card');
+  if(!('IntersectionObserver' in window))return;
+  els.forEach(function(e){e.classList.add('reveal');});
+  var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.12});
+  els.forEach(function(e){io.observe(e);});
+})();
