@@ -162,3 +162,16 @@ header.site .menu-btn{color:#fff}
 .chip-d{top:38%;left:-4.2rem;animation-delay:2s}
 @media(max-width:1020px){.chip-d{left:-1rem}}
 @media(max-width:640px){.hero-visual{margin-top:0}.chip-d{left:-.4rem;top:34%}}
+
+/* Proof carousel */
+.carousel-wrap{position:relative}
+.carousel{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(300px,340px);gap:1.2rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:.4rem .2rem 1rem;-webkit-overflow-scrolling:touch}
+.carousel .card{scroll-snap-align:start}
+.car-btn{position:absolute;top:38%;z-index:5;width:2.9rem;height:2.9rem;border-radius:50%;border:none;background:linear-gradient(135deg,#06351f,#0d7a47);color:#fff;font-size:1.5rem;cursor:pointer;box-shadow:0 10px 24px rgba(6,53,31,.35)}
+.car-btn.prev{left:-1.2rem}.car-btn.next{right:-1.2rem}
+.carousel-hint{text-align:center;margin-top:.2rem}
+@media(max-width:640px){.carousel{grid-auto-columns:86vw}.car-btn.prev{left:-.4rem}.car-btn.next{right:-.4rem}}
+/* Chips clear of face */
+.chip{font-size:.82rem;padding:.5rem .8rem}
+.chip-a{top:2%;left:-4.6rem}.chip-d{top:34%;left:-5.2rem}.chip-b{bottom:26%;right:-4.4rem}.chip-c{bottom:-1rem;left:2%}
+@media(max-width:1020px){.chip-a{left:-1.2rem}.chip-d{left:-1.4rem}.chip-b{right:-1.2rem}}

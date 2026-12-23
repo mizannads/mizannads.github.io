@@ -47,3 +47,14 @@
   var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}});},{threshold:.12});
   els.forEach(function(e){io.observe(e);});
 })();
+
+(function(){
+  document.querySelectorAll('.carousel-wrap').forEach(function(w){
+    var c=w.querySelector('.carousel');if(!c)return;
+    var step=function(){return Math.min(360,c.clientWidth*.9);};
+    var p=w.querySelector('.prev'),n=w.querySelector('.next');
+    if(p)p.addEventListener('click',function(){c.scrollBy({left:-step(),behavior:'smooth'});});
+    if(n)n.addEventListener('click',function(){c.scrollBy({left:step(),behavior:'smooth'});});
+  });
+  setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in');});},2500);
+})();
