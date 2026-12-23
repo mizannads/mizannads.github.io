@@ -29,3 +29,13 @@
   box.addEventListener('click',function(e){if(e.target===box)close();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('open'))close();});
 })();
+
+(function(){
+  var btns=document.querySelectorAll('.filter-btn');if(!btns.length)return;
+  var groups=document.querySelectorAll('.case-group');
+  function apply(f){groups.forEach(function(g){g.hidden=!(f==='all'||g.getAttribute('data-group')===f);});
+    btns.forEach(function(b){b.classList.toggle('active',b.getAttribute('data-filter')===f);});}
+  btns.forEach(function(b){b.addEventListener('click',function(){apply(b.getAttribute('data-filter'));history.replaceState(null,'','#'+b.getAttribute('data-filter'));});});
+  var hash=location.hash.replace('#','');
+  if(['meta-ecom','meta-service','google-ecom','google-service'].indexOf(hash)>-1)apply(hash);
+})();
