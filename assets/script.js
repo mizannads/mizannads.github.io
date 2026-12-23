@@ -10,7 +10,7 @@
 })();
 
 (function(){
-  var btns=document.querySelectorAll('[data-lightbox]');
+  var btns=document.querySelectorAll('[data-lightbox],.proof-shot');
   if(!btns.length)return;
   var box=document.createElement('div');
   box.className='lightbox';box.setAttribute('role','dialog');box.setAttribute('aria-modal','true');box.setAttribute('aria-label','Screenshot enlarged view');
