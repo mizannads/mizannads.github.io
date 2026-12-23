@@ -25,7 +25,7 @@
     cap.textContent=fc?fc.textContent.replace(/\s*·\s*tap to enlarge\s*$/,''):'';
     box.classList.add('open');document.body.style.overflow='hidden';closeBtn.focus();
   });});
-  closeBtn.addEventListener('click',close);
+  img.addEventListener('click',function(){img.classList.toggle('zoomed');});closeBtn.addEventListener('click',close);
   box.addEventListener('click',function(e){if(e.target===box)close();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&box.classList.contains('open'))close();});
 })();
