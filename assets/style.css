@@ -196,3 +196,6 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
 .hero .btn.ghost{background:linear-gradient(135deg,#0d7a47,#12a35e)!important;color:#fff!important;border:none!important;box-shadow:0 10px 26px rgba(18,163,94,.35)}
 .proof-grid .proof{background:#0a3d26!important}
 .chip .dot,.chip i,.chip::before{background:#06351f!important}
+.carousel{grid-auto-columns:calc((100% - 2.4rem)/3)!important}
+@media(max-width:900px){.carousel{grid-auto-columns:calc((100% - 1.2rem)/2)!important}}
+@media(max-width:600px){.carousel{grid-auto-columns:86vw!important}}
