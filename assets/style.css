@@ -195,3 +195,4 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
 .proof-grid .proof .num{color:#ffd166!important}
 .hero .btn.ghost{background:linear-gradient(135deg,#0d7a47,#12a35e)!important;color:#fff!important;border:none!important;box-shadow:0 10px 26px rgba(18,163,94,.35)}
 .proof-grid .proof{background:#0a3d26!important}
+.chip .dot,.chip i,.chip::before{background:#06351f!important}
