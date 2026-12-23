@@ -151,3 +151,14 @@ header.site .menu-btn{color:#fff}
 .btn:hover{transform:translateY(-2px)}
 .filter-btn.active{background:linear-gradient(135deg,#06351f,#0d7a47)}
 @media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+
+/* Modern portrait frame, raised, face clear */
+.hero-visual{align-self:start;margin-top:-1.2rem}
+.portrait-frame{border-radius:36px;padding:1rem 1rem 0;background:linear-gradient(160deg,rgba(255,255,255,.20),rgba(255,255,255,.05)),linear-gradient(155deg,#0d7a47,#10224A 62%);border:1px solid rgba(255,255,255,.35);box-shadow:0 0 0 1px rgba(255,255,255,.12),0 34px 70px rgba(3,10,30,.55)}
+.portrait-frame::before{border-radius:inherit;background:radial-gradient(300px 200px at 50% 0%,rgba(183,244,210,.35),transparent 65%)}
+.chip-a{top:4%;left:-3.4rem}
+.chip-b{bottom:30%;right:-3rem}
+.chip-c{bottom:-1rem;left:4%}
+.chip-d{top:38%;left:-4.2rem;animation-delay:2s}
+@media(max-width:1020px){.chip-d{left:-1rem}}
+@media(max-width:640px){.hero-visual{margin-top:0}.chip-d{left:-.4rem;top:34%}}
