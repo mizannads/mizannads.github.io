@@ -185,3 +185,12 @@ header.site .menu-btn{color:#fff}
 header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d7a47)!important}
 .hero h1 em{background:linear-gradient(90deg,#f2a33a,#ffd166,#7ee2ae);-webkit-background-clip:text;background-clip:text;color:transparent}
 @media(prefers-reduced-motion:reduce){.hero .eyebrow{animation:none}}
+
+/* Solid eyebrow, colorful proof boxes + secondary CTA */
+.hero .eyebrow{animation:none!important;background:none!important;-webkit-background-clip:initial;background-clip:initial;color:#ffd166!important;border:1px solid rgba(255,209,102,.7);font-weight:800}
+.hero .btn-ghost,.hero a.btn-outline{background:linear-gradient(135deg,#0d7a47,#12a35e)!important;color:#fff!important;border:none!important;box-shadow:0 10px 26px rgba(18,163,94,.35)}
+.proof-band .stat,.stats .stat{background:linear-gradient(150deg,rgba(13,122,71,.35),rgba(255,255,255,.06))!important;border:1px solid rgba(126,226,174,.45)!important}
+.proof-band .stat strong,.stats .stat strong,.stat .num{color:#ffd166!important}
+.proof-grid .proof{background:linear-gradient(150deg,rgba(13,122,71,.4),rgba(255,209,102,.12))!important;border:1px solid rgba(126,226,174,.5)!important}
+.proof-grid .proof .num{color:#ffd166!important}
+.hero .btn.ghost{background:linear-gradient(135deg,#0d7a47,#12a35e)!important;color:#fff!important;border:none!important;box-shadow:0 10px 26px rgba(18,163,94,.35)}
