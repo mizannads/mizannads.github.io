@@ -204,3 +204,4 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
 .proof-shot img{width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 .lightbox img{cursor:zoom-in;transition:transform .25s}
 .lightbox img.zoomed{transform:scale(1.8);cursor:zoom-out}
+.proof-shot img,.lightbox img{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-user-drag:none}

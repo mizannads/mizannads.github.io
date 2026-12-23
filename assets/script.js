@@ -58,3 +58,5 @@
   });
   setTimeout(function(){document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('in');});},2500);
 })();
+document.addEventListener('contextmenu',function(e){if(e.target.closest('.proof-shot img,.lightbox img'))e.preventDefault();});
+document.addEventListener('dragstart',function(e){if(e.target.closest('.proof-shot img,.lightbox img'))e.preventDefault();});
