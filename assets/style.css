@@ -178,3 +178,10 @@ header.site .menu-btn{color:#fff}
 
 /* Prominent niche badge */
 .card .tag{display:inline-block;background:linear-gradient(135deg,#06351f,#0d7a47);color:#fff;font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:.42rem .85rem;border-radius:999px;margin-bottom:.7rem}
+
+/* Animated eyebrow + banner polish */
+.hero .eyebrow{background:linear-gradient(90deg,#f2a33a,#ffd166,#0d7a47,#f2a33a);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent!important;border:1px solid rgba(242,163,58,.55);animation:eyebrowShift 5s linear infinite}
+@keyframes eyebrowShift{to{background-position:250% 0}}
+header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d7a47)!important}
+.hero h1 em{background:linear-gradient(90deg,#f2a33a,#ffd166,#7ee2ae);-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(prefers-reduced-motion:reduce){.hero .eyebrow{animation:none}}
