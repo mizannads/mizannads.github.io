@@ -60,3 +60,4 @@
 })();
 document.addEventListener('contextmenu',function(e){if(e.target.closest('.proof-shot img,.lightbox img'))e.preventDefault();});
 document.addEventListener('dragstart',function(e){if(e.target.closest('.proof-shot img,.lightbox img'))e.preventDefault();});
+document.querySelectorAll('[data-proof-filter]').forEach(function(b){function go(){var f=b.getAttribute('data-proof-filter');document.querySelectorAll('[data-proof-filter]').forEach(function(x){x.classList.toggle('active',x===b);});document.querySelectorAll('.carousel .card[data-cat]').forEach(function(c){c.hidden=c.getAttribute('data-cat')!==f;});var car=document.querySelector('.carousel');if(car){car.scrollTo({left:0,behavior:'smooth'});car.scrollIntoView({behavior:'smooth',block:'center'});}}b.addEventListener('click',go);b.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});});
