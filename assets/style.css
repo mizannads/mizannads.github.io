@@ -239,3 +239,19 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
   table{display:block;overflow-x:auto}
   img{max-width:100%;height:auto}
 }
+
+@media(max-width:760px){
+  .wa-float{display:none!important}
+  nav.main.open, .nav-links.open, header.site nav.open{background:#06351f!important}
+  nav.main.open a,.nav-links.open a,header.site nav.open a{color:#fff!important}
+  .hero-visual{display:flex;flex-direction:column;align-items:center}
+  .chip{position:static!important;margin:.3rem}
+  .hero-visual .chips{display:flex;flex-wrap:wrap;justify-content:center}
+}
+.chips{display:contents}
+@media(max-width:760px){
+  .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem;margin-top:.8rem;max-width:94vw}
+  header.site nav{background:#06351f!important}
+  header.site nav a{color:#fff!important}
+  .menu-btn{color:#fff!important;border-color:#fff!important}
+}
