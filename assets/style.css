@@ -276,3 +276,7 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
 .next-card{background:linear-gradient(160deg,#e8f7ee,#fff7e0)!important;border:2px solid #0d7a47!important}
 .contact-form-card button[type=submit],.contact-form-card .btn{background:linear-gradient(90deg,#ffd166,#ffb703)!important;color:#06351f!important;font-weight:900!important;font-size:1.1rem!important;padding:1rem!important;border:3px solid #fff!important;box-shadow:0 12px 28px rgba(255,183,3,.45);cursor:pointer;width:100%}
 .contact-form-card button[type=submit]:hover{transform:translateY(-2px)}
+.next-card{background:linear-gradient(160deg,#0a2e5c,#06351f)!important;color:#fff!important;border:2px solid #ffd166!important}
+.next-card h2,.next-card h3,.next-card strong{color:#ffd166!important}
+.next-card p,.next-card li{color:#eef6ff!important}
+.next-card a{color:#7dd3fc!important;font-weight:700}
