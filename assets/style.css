@@ -307,3 +307,4 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
  .chip-c{position:absolute!important;bottom:-1.1rem;left:12%}
 }
 .btn.ghost,.btn-outline{background:linear-gradient(90deg,#1b4fd8,#2563eb)!important;color:#fff!important;border:none!important;font-weight:800}
+@media(min-width:761px){.chip-d{top:auto!important;bottom:26%!important;left:auto!important;right:-3rem!important}}
