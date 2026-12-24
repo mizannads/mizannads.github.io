@@ -21,7 +21,7 @@
   btns.forEach(function(b){b.addEventListener('click',function(){
     var im=b.querySelector('img');if(!im)return;
     lastFocus=b;img.src=im.currentSrc||im.src;img.alt=im.alt;
-    var fc=b.parentElement.querySelector('figcaption');
+    var fc=b.querySelector('figcaption')||b.parentElement.querySelector('figcaption');
     cap.textContent=fc?fc.textContent.replace(/\s*·\s*tap to enlarge\s*$/,''):'';
     box.classList.add('open');document.body.style.overflow='hidden';closeBtn.focus();
   });});
