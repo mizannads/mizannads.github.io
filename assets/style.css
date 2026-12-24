@@ -209,3 +209,33 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
 .proof-filter:hover{transform:translateY(-3px)}
 .proof-filter.active{border:2px solid #0d7a47!important;box-shadow:0 14px 34px rgba(13,122,71,.25)}
 .carousel .card[hidden]{display:none!important}
+
+/* Mobile friendly pass */
+@media(max-width:760px){
+  body{font-size:16px;overflow-x:hidden}
+  .wrap{width:94%}
+  header.site .nav{padding:.6rem 0;gap:.6rem}
+  .logo{font-size:1.15rem}
+  .nav .btn{padding:.55rem .9rem;font-size:.85rem}
+  .hero{padding:1.6rem 0 1.4rem}
+  .hero h1{font-size:2.15rem;max-width:100%}
+  .hero .sub{font-size:1rem}
+  .cta-row{flex-direction:column;align-items:stretch}
+  .cta-row .btn{text-align:center}
+  .portrait-frame{width:min(300px,86vw);margin:0 auto}
+  .chip{font-size:.72rem;padding:.42rem .65rem}
+  .chip-a{left:-.2rem;top:3%}.chip-d{left:-.2rem;top:32%}.chip-b{right:-.2rem;bottom:24%}.chip-c{left:2%;bottom:-.8rem}
+  .proof-grid{grid-template-columns:1fr 1fr;gap:.7rem}
+  .proof{padding:.85rem}
+  .proof .num{font-size:1.45rem}
+  section{padding:2.4rem 0}
+  .grid.c3,.grid.c2{grid-template-columns:1fr}
+  .carousel{grid-auto-columns:88vw!important;gap:.9rem}
+  .car-btn{width:2.4rem;height:2.4rem}
+  .filter-bar{overflow-x:auto;flex-wrap:nowrap;justify-content:flex-start}
+  .wa-float{bottom:5.2rem;right:.8rem;padding:.65rem 1rem;font-size:.9rem}
+  footer.site{padding-bottom:8.5rem}
+  .foot-grid{grid-template-columns:1fr;gap:1.4rem}
+  table{display:block;overflow-x:auto}
+  img{max-width:100%;height:auto}
+}
