@@ -296,3 +296,5 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
 .next-card h2,.next-card h3,.next-card strong{color:#fff!important}
 .next-card p,.next-card li{color:#dff5e8!important}
 .next-card a{color:#ffd166!important}
+.chip{display:inline-flex;align-items:center;gap:.45rem;width:max-content;max-width:92vw}
+@media(max-width:760px){.hero h1{font-size:2rem}.proof-grid{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr!important}.carousel{grid-auto-columns:88vw!important}}
