@@ -280,3 +280,7 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
 .next-card h2,.next-card h3,.next-card strong{color:#ffd166!important}
 .next-card p,.next-card li{color:#eef6ff!important}
 .next-card a{color:#7dd3fc!important;font-weight:700}
+.next-card{background:#b9f2cc!important;color:#06351f!important;border:3px solid #0d7a47!important}
+.next-card h2,.next-card h3,.next-card strong{color:#06351f!important}
+.next-card p,.next-card li{color:#123524!important}
+.next-card a{color:#0a5c36!important;font-weight:800}
