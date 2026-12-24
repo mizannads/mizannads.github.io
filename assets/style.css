@@ -315,3 +315,5 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
 .portrait-frame{background:transparent!important;border:none!important;padding:0!important}
 .portrait-frame picture{display:block}
 .portrait-frame img{width:100%!important;height:auto!important;border-radius:36px}
+.portrait-frame{background:linear-gradient(160deg,#0d7a47,#0a2e5c)!important;border-radius:36px!important;padding:.6rem!important}
+.portrait-frame img{border-radius:28px;width:100%!important}
