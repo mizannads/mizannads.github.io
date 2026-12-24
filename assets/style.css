@@ -329,3 +329,8 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
  .portrait-frame img{height:auto!important}
  .chips{margin-top:.7rem}
 }
+@media(max-width:760px){
+ .portrait-frame{width:min(300px,80vw)!important;margin:0 auto}
+ .chips{display:flex!important;flex-wrap:wrap;justify-content:center;gap:.5rem}
+ .chip{font-size:.78rem}
+}
