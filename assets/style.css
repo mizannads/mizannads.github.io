@@ -284,3 +284,11 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
 .next-card h2,.next-card h3,.next-card strong{color:#06351f!important}
 .next-card p,.next-card li{color:#123524!important}
 .next-card a{color:#0a5c36!important;font-weight:800}
+.hero-visual{position:relative}
+.chip{white-space:nowrap;z-index:5}
+@media(min-width:761px){
+ .chip-a{position:absolute;top:2%;left:-3rem}
+ .chip-d{position:absolute;top:34%;left:-6.5rem}
+ .chip-b{position:absolute;bottom:22%;right:-3.5rem}
+ .chip-c{position:absolute;bottom:-1rem;left:0}
+}
