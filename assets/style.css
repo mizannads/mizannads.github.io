@@ -323,3 +323,4 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
 .portrait-frame picture,.portrait-frame img{width:100%!important;height:100%!important;object-fit:cover!important}
 .chip{z-index:30!important}
 .portrait-frame img{transform:scale(1.06);transform-origin:bottom right}
+.portrait-frame img{transform:none!important}
