@@ -255,3 +255,21 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
   header.site nav a{color:#fff!important}
   .menu-btn{color:#fff!important;border-color:#fff!important}
 }
+
+/* Mobile menu + hero order + contact */
+.contact-form-card{background:linear-gradient(160deg,#06351f,#0a5c36)!important;color:#fff;border:2px solid #ffd166!important;box-shadow:0 20px 44px rgba(6,53,31,.35)}
+.contact-form-card h2,.contact-form-card label{color:#fff!important}
+.contact-form-card p{color:#dff5e8!important}
+.contact-form-card input,.contact-form-card select,.contact-form-card textarea{background:#fff;color:#10233f;border-radius:12px}
+@media(max-width:760px){
+  header.site .nav{position:relative}
+  .menu-btn{order:-1;margin-left:0!important;margin-right:.6rem;color:#fff!important;border-color:#fff!important;background:rgba(255,255,255,.12)!important}
+  header.site nav{position:absolute;top:100%;left:0;right:0;background:#06351f!important;padding:1rem;z-index:99;display:none;flex-direction:column;gap:.8rem;border-radius:0 0 16px 16px;box-shadow:0 18px 34px rgba(0,0,0,.35)}
+  header.site nav.open{display:flex!important}
+  header.site nav a{color:#fff!important;font-weight:700;padding:.45rem .2rem}
+  .hero-grid{display:flex;flex-direction:column}
+  .hero-visual{order:-1;margin-bottom:1rem}
+  .wa-float{display:none!important}
+  .chips{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem;margin-top:.8rem}
+  .chip{position:static!important}
+}
