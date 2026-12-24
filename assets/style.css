@@ -292,3 +292,7 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
  .chip-b{position:absolute;bottom:22%;right:-3.5rem}
  .chip-c{position:absolute;bottom:-1rem;left:0}
 }
+.next-card{background:linear-gradient(160deg,#06351f,#0a5c36)!important;color:#fff!important;border:2px solid #ffd166!important}
+.next-card h2,.next-card h3,.next-card strong{color:#fff!important}
+.next-card p,.next-card li{color:#dff5e8!important}
+.next-card a{color:#ffd166!important}
