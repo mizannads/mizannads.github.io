@@ -298,3 +298,12 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
 .next-card a{color:#ffd166!important}
 .chip{display:inline-flex;align-items:center;gap:.45rem;width:max-content;max-width:92vw}
 @media(max-width:760px){.hero h1{font-size:2rem}.proof-grid{grid-template-columns:1fr 1fr}.grid{grid-template-columns:1fr!important}.carousel{grid-auto-columns:88vw!important}}
+.hero,.hero-visual{overflow:visible!important}
+.chip{z-index:20!important}
+@media(min-width:761px){
+ .chip-a{position:absolute!important;top:1rem;left:-2.5rem}
+ .chip-d{position:absolute!important;top:38%;left:-7rem}
+ .chip-b{position:absolute!important;bottom:26%;right:-3rem}
+ .chip-c{position:absolute!important;bottom:-1.1rem;left:12%}
+}
+.btn.ghost,.btn-outline{background:linear-gradient(90deg,#1b4fd8,#2563eb)!important;color:#fff!important;border:none!important;font-weight:800}
