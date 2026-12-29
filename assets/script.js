@@ -61,3 +61,14 @@
 document.addEventListener('contextmenu',function(e){if(e.target.closest('.proof-shot img,.lightbox img'))e.preventDefault();});
 document.addEventListener('dragstart',function(e){if(e.target.closest('.proof-shot img,.lightbox img'))e.preventDefault();});
 document.querySelectorAll('[data-proof-filter]').forEach(function(b){function go(){var f=b.getAttribute('data-proof-filter');document.querySelectorAll('[data-proof-filter]').forEach(function(x){x.classList.toggle('active',x===b);});document.querySelectorAll('.carousel .card[data-cat]').forEach(function(c){c.hidden=c.getAttribute('data-cat')!==f;});var car=document.querySelector('.carousel');if(car){car.scrollTo({left:0,behavior:'smooth'});car.scrollIntoView({behavior:'smooth',block:'center'});}}b.addEventListener('click',go);b.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();go();}});});
+// counter animation
+document.querySelectorAll('.proof .num,.chip').forEach(el=>{
+ const t=el.textContent; const m=t.match(/([\d,]+\.?\d*)/); if(!m)return;
+ const target=parseFloat(m[1].replace(/,/g,'')); if(!target)return;
+ const dec=(m[1].split('.')[1]||'').length; const comma=m[1].includes(',');
+ let start=null; const dur=1400;
+ function step(ts){if(!start)start=ts;const p=Math.min((ts-start)/dur,1);const v=target*(1-Math.pow(1-p,3));
+  let s=v.toFixed(dec); if(comma)s=Number(s).toLocaleString('en-US',{minimumFractionDigits:dec});
+  el.textContent=t.replace(m[1],s); if(p<1)requestAnimationFrame(step); else el.textContent=t;}
+ requestAnimationFrame(step);
+});

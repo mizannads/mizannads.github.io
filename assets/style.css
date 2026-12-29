@@ -334,3 +334,8 @@ header.site{background:linear-gradient(90deg,#04291a,#06351f 40%,#0a5c36 75%,#0d
  .chips{display:flex!important;flex-wrap:wrap;justify-content:center;gap:.5rem}
  .chip{font-size:.78rem}
 }
+.has-sub{position:relative}
+.submenu{display:none;position:absolute;top:100%;left:0;background:#06351f;border-radius:10px;padding:.5rem;min-width:170px;box-shadow:0 12px 30px rgba(0,0,0,.35);z-index:99}
+.submenu a{display:block;padding:.55rem .8rem;white-space:nowrap}
+.has-sub:hover .submenu,.has-sub:focus-within .submenu{display:block}
+@media(max-width:760px){.submenu{position:static;box-shadow:none;background:transparent}.has-sub:hover .submenu{display:block}}
